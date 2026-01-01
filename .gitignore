@@ -11,3 +11,6 @@ wheels/
 .claude/settings.local.json
 out/*
 !out/.gitkeep
+
+# ocp-viewer logs
+ocp-viewer.log
